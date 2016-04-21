@@ -18,7 +18,7 @@
     </tr>
   </tbody>
 </table>
-## Hyipinfo
+## Hyipteam
 You are browsing **our wiki**:    
 [![HYIP Info](https://avatars1.githubusercontent.com/u/11951641?v=3&s=200)](https://github.com/hyipinfo)    
 We are **the Organization** under:    
