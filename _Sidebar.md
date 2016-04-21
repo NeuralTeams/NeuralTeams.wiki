@@ -1,6 +1,6 @@
 ## Hyipteam
 You are browsing **our wiki**:    
-[![HYIP Info](https://avatars1.githubusercontent.com/u/11951641?v=3&s=200)](https://github.com/hyipinfo)    
+[![HYIP Script](https://avatars1.githubusercontent.com/u/11951705?v=3&s=200)](https://github.com/hyipscript)    
 We are **the Organization** under:    
 [![HYIP Project](https://avatars2.githubusercontent.com/u/8466209?v=3&s=460)](https://github.com/hyip)    
 ## Navigation
